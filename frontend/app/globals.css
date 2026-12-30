@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  /* Brand & Accent Colors */
+  --color-forest-hero: #143d2b;
+  --color-forest-leaf: #2d6a4f;
+  --color-honey-gold: #e9b949;
+  --color-coffee-brown: #5c3a21;
+  --color-olive-green: #6b7f3b;
+  --color-whatsapp-green: #15803d;
+  --color-whatsapp-hover: #166534;
+
+  /* Semantic Surface & Text Tokens (Light Mode) */
+  --color-light-primary: #012d1d;
+  --color-light-on-primary: #ffffff;
+  --color-light-primary-container: #143d2b;
+  --color-light-secondary: #526259;
+  --color-light-secondary-container: #d5e7db;
+  --color-light-on-secondary-container: #101e17;
+  --color-light-error: #ba1a1a;
+  --color-light-on-error: #ffffff;
+  --color-light-background: #f9faf6;
+  --color-light-surface: #ffffff;
+  --color-light-surface-container-low: #f3f4f1;
+  --color-light-surface-container: #eeeeeb;
+  --color-light-surface-container-high: #e8e8e5;
+  --color-light-on-surface: #1a1c1a;
+  --color-light-on-surface-variant: #414844;
+  --color-light-outline: #717973;
+  --color-light-outline-variant: #c1c8c2;
+  --color-light-inverse-surface: #2f312f;
+
+  /* Section-specific Tokens */
+  --color-product-bg: #faf6ee;
+  --color-product-border: #e5dec9;
+  --color-product-navy: #162447;
+
+  /* Dark Mode Tokens (Prepared for future iteration) */
+  --color-dark-background: #121412;
+  --color-dark-surface: #121412;
+  --color-dark-surface-container-low: #1a1c1a;
+  --color-dark-surface-container: #1e201e;
+  --color-dark-primary: #a5d0b9;
+  --color-dark-on-primary: #0e3727;
+  --color-dark-primary-container: #1b4332;
+  --color-dark-on-surface: #e2e3e0;
+  --color-dark-on-surface-variant: #c1c8c2;
+  --color-dark-outline-variant: #414844;
+  --color-dark-error: #ffb4ab;
+
+  /* Fonts */
+  --font-display: var(--font-albert-sans), "Albert Sans", sans-serif;
+  --font-sans: var(--font-commissioner), "Commissioner", sans-serif;
+  --font-serif: var(--font-playfair-display), "Playfair Display", Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-light-background);
+  color: var(--color-light-on-surface);
+  font-family: var(--font-sans);
+}
+
+.news-card-scrim {
+  background: linear-gradient(
+    to top,
+    rgba(9, 20, 42, 0.94) 0%,
+    rgba(9, 20, 42, 0.65) 45%,
+    rgba(9, 20, 42, 0) 100%
+  );
+}
